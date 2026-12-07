@@ -1,0 +1,5 @@
+PASS test_absorbance_peaks
+PASS test_prereceptoral_anchors
+PASS test_rho_matches_reported_value
+PASS test_chance_level_psychometric
+PASS test_nominal_stimulus_is_silent_for_nominal_observer

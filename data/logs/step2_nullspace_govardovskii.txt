@@ -1,0 +1,15 @@
+Max 4th-cone Weber contrast (%), L/M/S held exactly fixed; background 50% drive
+Targets from paper: strong threshold 0.87%, low-gain 3.31%
+
+Primary FWHM = 10 nm
+  set  | shift  3 nm | shift  6 nm | shift 12 nm | cond(4x5) @6nm
+  A    |      0.82% |      1.46% |      2.17% | 111
+  B    |      1.11% |      1.94% |      2.81% | 106
+  C    |      1.06% |      1.84% |      2.61% | 109
+
+Primary FWHM = 25 nm
+  set  | shift  3 nm | shift  6 nm | shift 12 nm | cond(4x5) @6nm
+  A    |      0.77% |      1.37% |      2.04% | 120
+  B    |      1.05% |      1.84% |      2.67% | 112
+  C    |      0.97% |      1.70% |      2.42% | 117
+

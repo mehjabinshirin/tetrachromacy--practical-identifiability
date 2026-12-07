@@ -1,0 +1,3 @@
+primaries n=5 (null-space dim 2); sigma scale 1.0; stimulus set: 60.  min mean KL/trial (nats) of best trichromat vs truth
+  variable  median KL 0.0001   10-90%: 0.0001-0.0003   -> trials to BF100 ~ 38692  | best single stimulus KL 0.0000
+  strong    median KL 0.0010   10-90%: 0.0009-0.0016   -> trials to BF100 ~ 4532  | best single stimulus KL 0.0054

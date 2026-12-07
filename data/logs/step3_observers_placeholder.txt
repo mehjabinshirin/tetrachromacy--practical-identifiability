@@ -1,0 +1,24 @@
+
+=== paper SDs (15%,20%,2nm) | nominal-observer design, 4th-cone signal = 1.54% ===
+Residual cone contrast in trichromats (%), median / 95th pct:
+  S: 4.48 / 13.21
+  M: 1.17 / 3.30
+  L: 0.59 / 1.80
+  fraction of observers with any residual > 4th-cone signal: 0.86
+Ensemble-robust design (eps = max allowed residual contrast):
+  eps= 0.5%  -> 4th-cone contrast 0.52%
+  eps= 1.0%  -> 4th-cone contrast 1.05%
+  eps= 2.0%  -> 4th-cone contrast 2.06%
+  eps= 5.0%  -> 4th-cone contrast 5.06%
+
+=== Asano-like SDs (19%,37%,2nm) | nominal-observer design, 4th-cone signal = 1.54% ===
+Residual cone contrast in trichromats (%), median / 95th pct:
+  S: 5.89 / 15.62
+  M: 2.09 / 5.69
+  L: 0.91 / 2.71
+  fraction of observers with any residual > 4th-cone signal: 0.93
+Ensemble-robust design (eps = max allowed residual contrast):
+  eps= 0.5%  -> 4th-cone contrast 0.50%
+  eps= 1.0%  -> 4th-cone contrast 1.00%
+  eps= 2.0%  -> 4th-cone contrast 2.00%
+  eps= 5.0%  -> 4th-cone contrast 5.00%

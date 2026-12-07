@@ -1,0 +1,24 @@
+rho (Stockman-Rider corneal fundamentals) vs paper
+  shift  1 nm: 0.0066   paper 0.0035
+  shift  3 nm: 0.0189   paper 0.0109
+  shift  6 nm: 0.0346   paper 0.0228
+  shift 12 nm: 0.0562   paper 0.0447
+
+Max 4th-cone contrast (%), LMS exactly silent for nominal observer, FWHM 25 nm
+  Set A: 3nm: 1.29%  6nm: 2.35%  12nm: 3.83%
+  Set B: 3nm: 1.33%  6nm: 2.44%  12nm: 3.93%
+  Set C: 3nm: 1.56%  6nm: 2.82%  12nm: 4.45%
+
+Set B, 6 nm carrier, nominal-observer design: 4th-cone signal 2.44%
+Residual cone contrast in 1000 Asano-SD trichromats (%), median / 95th:
+  S: 2.64 / 7.92
+  M: 2.24 / 6.77
+  L: 1.18 / 3.67
+  fraction with max-cone residual > 4th-cone signal: 0.75
+
+Ensemble-robust design (worst-case over 300 training observers), evaluated on 1000 held-out:
+  eps%  4th-cone%  held-out residual 50th/95th pct (max over S,M,L)  ratio signal/95th
+   0.5     0.56      0.43 /   0.48                  1.18
+   1.0     1.13      0.86 /   0.96                  1.18
+   2.0     2.24      1.74 /   1.92                  1.16
+   5.0     5.24      4.73 /   4.91                  1.07

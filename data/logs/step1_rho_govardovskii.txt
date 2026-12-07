@@ -1,0 +1,16 @@
+Paper's values: 1nm 0.0035 | 3nm 0.0109 | 6nm 0.0228 | 12nm 0.0447
+
+shift from M (530)
+  d_lmax=  0.5 nm  rho=0.0024
+  d_lmax=  1.0 nm  rho=0.0048
+  d_lmax=  3.0 nm  rho=0.0134
+  d_lmax=  6.0 nm  rho=0.0237
+  d_lmax= 12.0 nm  rho=0.0352
+  d_lmax= 20.0 nm  rho=0.0308
+shift from L (559)
+  d_lmax=  0.5 nm  rho=0.0025
+  d_lmax=  1.0 nm  rho=0.0050
+  d_lmax=  3.0 nm  rho=0.0158
+  d_lmax=  6.0 nm  rho=0.0341
+  d_lmax= 12.0 nm  rho=0.0775
+  d_lmax= 20.0 nm  rho=0.1467

@@ -1,0 +1,8 @@
+carrier 12.0 nm, g4=1; 60 stimuli; mimic box = true trichromatic parameters +- f SD  (f=1 => M-peak known to +-1.5 nm, L +-2.0 nm)
+  f=3.00  mean KL 0.0011 (trials to BF100 ~  4330)   best-stimulus KL 0.0150 (~  307)
+  f=1.00  mean KL 0.0096 (trials to BF100 ~   479)   best-stimulus KL 0.1127 (~   41)
+  f=0.50  mean KL 0.0151 (trials to BF100 ~   305)   best-stimulus KL 0.1622 (~   28)
+  f=0.20  mean KL 0.0245 (trials to BF100 ~   188)   best-stimulus KL 0.2870 (~   16)
+  f=0.10  mean KL 0.0289 (trials to BF100 ~   160)   best-stimulus KL 0.3253 (~   14)
+  f=0.05  mean KL 0.0322 (trials to BF100 ~   143)   best-stimulus KL 0.3292 (~   14)
+(25s)
