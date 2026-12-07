@@ -69,6 +69,7 @@ The sequential runs use fixed seeds except three carrier cells in step 8 (see `d
 4. `docs/04_ASSUMPTIONS_AND_LIMITATIONS.md` - what would change the conclusions.
 5. `docs/05_PRESENTATION_GUIDE.md` - scripts, cheat-sheet of numbers, anticipated questions.
 6. `docs/06_LEARNING_GUIDE.md` - the concepts, from first principles, with exercises.
+7. `docs/08_RELATED_WORK_AND_NOVELTY.md` - prior work found so far and what can (and cannot) be claimed as new.
 
 ## Important caveats
 
@@ -76,6 +77,7 @@ The sequential runs use fixed seeds except three carrier cells in step 8 (see `d
 * Calibration is assumed to exist, to be unbiased, and to be independent of the fourth cone.
 * A positive call means "a fourth-cone signal is present", not "functional four-dimensional colour vision".
 * The reference list in the poster and docs should be verified before citation (see `docs/04`).
+* Novelty has **not** been established: the methods are standard components and related prior work exists (see `docs/08`).
 
 ## Licence
 
