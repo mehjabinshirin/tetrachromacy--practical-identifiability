@@ -2,14 +2,16 @@
 
 **Title:** Unlocking the Fourth Cone: Bounding Metameric Isolation and Observer Variability in Tetrachromatic Color Science
 
-**Abstract (295 words; limit 300):**
+**Abstract (305 words; limit 300):**
 
-Carriers of anomalous trichromacy may have a fourth cone class, yet behavioural tetrachromacy is rare. Testing needs lights matched for L, M and S but different for the fourth cone (silent substitution). But lens density, macular pigment and cone peak wavelength vary between people, so lights silent for the average eye are not silent for real eyes. How large is this problem, and what must be known about the observer?
+Carriers of anomalous trichromacy can express four cone classes, yet functional tetrachromacy is rare: an extra photopigment does not guarantee four-dimensional vision. Isolating a fourth cone is hard because its sensitivity lies close to the L and M cones, and because individual lens density, macular pigment and cone peak wavelength make lights silent for the average eye leak into the standard cones of real observers. We asked how well a fourth-cone signal can be separated from this variability, and what observer calibration must achieve.
 
-Extending silent-substitution simulations of observer variability (Spitschan et al., 2017) to a fourth cone, we combined the CIE-2006 cone model (Stockman & Rider, 2023), population variability (Asano et al., 2016), five narrow-band primaries and a fourth cone (M template shifted 3-15 nm). For a 6 nm shift only 3.5% of its norm lies outside L-M-S space, and a stimulus silent for the standard observer delivered at most 2.8% fourth-cone contrast. Yet 45% of simulated trichromats leaked more. Robust design and extra primaries raised the signal-to-leak ratio only to about 1.3, and the best-fitting trichromat mimicked carriers almost perfectly, implying thousands of trials.
+Extending silent-substitution simulations of observer variability (Spitschan et al., 2017) to a fourth cone, we combined CIE-2006 cone fundamentals (Stockman & Rider, 2023), eight-parameter population variability (Asano et al., 2016) and a five-primary paradigm. Three-interval oddity responses of virtual observers were analysed by sequential Bayesian model comparison, with stimuli chosen to maximise expected information gain.
 
-Calibration changed this. With the M-cone peak known to ±0.3 nm, a sequential Bayes-factor test with adaptive stimulus selection flagged 88% of 6 nm carriers (95% CI 80-94%) in a median of 60 trials and 90% of 12 nm carriers in 25 trials, versus 13% and 55% for a random schedule. None of 330 simulated trichromats was flagged (upper 95% bound 1.1%). Failure modes: a 3 nm calibration bias gave 38% false calls, low-gain carriers were never detected, and 24.5% of observers with four cones pooled into three channels were flagged.
+For a fourth cone 6 nm from M, only 3.5% of its norm (ρ = 0.035) lies outside trichromatic cone space, limiting fourth-cone contrast to 2.8%; unintended cone contrast exceeded this in 45% of simulated trichromats. Uncalibrated, a trichromat with displaced cone parameters could mimic a carrier almost perfectly (0.0004-0.0010 nats/trial; 4,500-10,700 trials to a Bayes factor of 100). With the M-cone peak known to ±0.3 nm and lens and macular parameters similarly calibrated, adaptive testing flagged 88% of 6 nm and 90% of 12 nm carriers in median 60 and 25 trials (random schedules: 13% and 55%), with no false positives among 330 trichromats (upper 95% bound 1.1%). A 3 nm calibration bias raised false positives to 38%; low-gain carriers were missed; 24.5% of observers whose four cones are pooled into three channels were flagged.
 
-Detection is limited less by hardware than by knowledge of the observer's optics. A positive result indicates a fourth-cone signal, not four-dimensional vision. All results are simulated, with assumed noise and calibration.
+Calibration, more than display hardware, limits detection of fourth-cone signals. A positive result indicates an additional cone signal, not four-dimensional colour perception. Results are simulated, with assumed noise and calibration.
+
+**Keywords:** tetrachromacy, colour vision, silent substitution, observer variability, adaptive Bayesian psychophysics
 
 **Before submitting:** no names or affiliations in the text (double-blind); add funding and conflicts in the form.
