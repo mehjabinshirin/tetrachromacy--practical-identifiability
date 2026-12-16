@@ -39,5 +39,9 @@ sequential() {   # args: COHORT F NOBS K SEED  (step7)  /  COHORT BIAS_NM FOP FP
   python src/step8_bias.py variable 1.5 0.2 0.2 40 800 101; python src/step8_bias.py variable -1.5 0.2 0.2 40 800 102; python src/step8_bias.py variable 3.0 0.2 0.2 40 800 103
   python src/step8_bias.py carrier6 0 0.2 1.0 40 800 111;  python src/step8_bias.py carrier6 0 1.0 0.2 40 800 112;     python src/step8_bias.py carrier6 3.0 0.2 0.2 40 800 113
 }
-finish() { python src/summarize_results.py | tee $L/summary_tables.md; python src/make_figs_a.py; python src/make_fig6.py; python src/make_fig7.py; }
-case $MODE in fast) fast;; bounds) bounds;; sequential) sequential;; all) fast; bounds; sequential; finish;; *) echo "usage: $0 [fast|bounds|sequential|all]";; esac
+roc() {   # ROC data (appends to data/results_step9_roc.json); args: COHORT F NOBS K SEED
+  python src/step9_roc.py variable 0.2 140 800 901; python src/step9_roc.py variable 0.2 130 800 902; python src/step9_roc.py variable 0.2 60 800 903
+  python src/step9_roc.py carrier6 0.2 100 800 911; python src/step9_roc.py carrier12 0.2 100 800 912; python src/step9_roc.py carrier6 0.5 60 800 913; python src/step9_roc.py variable 0.5 130 800 921
+}
+finish() { python src/summarize_results.py | tee $L/summary_tables.md; python src/make_figs_a.py; python src/make_fig6.py; python src/make_fig7.py; python src/make_fig8_9.py; }
+case $MODE in fast) fast;; bounds) bounds;; sequential) sequential;; roc) roc;; all) fast; bounds; sequential; roc; finish;; *) echo "usage: $0 [fast|bounds|sequential|roc|all]";; esac

@@ -18,6 +18,7 @@ Poster for the Annual Nepal AI School (ANAIS) 2026. *Status: preliminary simulat
 | What if the observer's M peak is calibrated to +-0.3 nm and stimuli are chosen adaptively? | 88 % of 6 nm carriers detected (95 % CI 80 to 94) in a median of 60 trials; 90 % of 12 nm carriers in 25 trials | `data/summary_step7.csv` |
 | Same, with a random fixed schedule? | 13 % and 55 % | same |
 | False alarms? | 0 of 330 trichromats (95 % upper bound 1.1 %) | same |
+| ROC of the sequential test? | AUC 0.984 (6 nm) and 0.996 (12 nm) with adaptive selection vs 0.887 for a random schedule (independent run, 100 carriers, 330 trichromats) | `data/results_step9_roc.json`, `figures/fig8_roc.png` |
 | What breaks it? | M-peak calibration bias of 3 nm gives 38 % false calls (15 of 40); low-gain carriers are never detected; 24.5 % of "pooled" four-cone controls are flagged | `data/summary_step8.csv` |
 
 ## Repository map
@@ -32,15 +33,17 @@ src/            code (run from the repo root; see run_all.sh)
   calib_test.py              same, as a function of calibration precision                                           <- current
   step7_sequential.py        sequential Bayesian test with calibrated priors (main results)                          <- current
   step8_bias.py              calibration bias and precision-split sensitivity                                        <- current
+  step9_roc.py               ROC data: decision statistic = max log10 Bayes factor within 400 trials (adaptive and random schedules)
   summarize_results.py       raw outcomes -> tables with exact confidence intervals
-  make_figs_a.py, make_fig6.py, make_fig7.py   poster figures
+  optics_confound_demo.py    lens/macular variation by wavelength (illustration for colour tests in ageing)
+  make_figs_a.py, make_fig6.py, make_fig7.py, make_fig8_9.py   poster figures (fig8 = ROC, fig9 = cone-mosaic schematic)
   step1_rho.py, step2_nullspace_contrast.py, step3_observers.py   EXPLORATORY, SUPERSEDED (placeholder templates; kept for the record)
 data/
   results_step7.json, results_step8.json   raw per-observer outcomes (decision, trials, log10 Bayes factor)
   summary_step7.csv, summary_step8.csv     summary tables with 95 % CIs
   logs/                                    console output of every analysis (the source of every number in docs/)
 figures/        seven poster figures (PNG, 300 dpi)
-poster/         poster.tex and compiled poster.pdf (A0 portrait)
+poster/         ANAIS2026_poster_final.pptx (editable A0 poster; build_poster_final.js regenerates it), its PDF, and the earlier LaTeX poster.tex/pdf
 docs/           project story, methods, results, limitations, presentation guide, learning guide, data dictionary
 tests/          model sanity checks against published reference values
 ```
@@ -70,6 +73,7 @@ The sequential runs use fixed seeds except three carrier cells in step 8 (see `d
 5. `docs/05_PRESENTATION_GUIDE.md` - scripts, cheat-sheet of numbers, anticipated questions.
 6. `docs/06_LEARNING_GUIDE.md` - the concepts, from first principles, with exercises.
 7. `docs/08_RELATED_WORK_AND_NOVELTY.md` - prior work found so far and what can (and cannot) be claimed as new.
+8. `docs/09_FACT_CHECK_OF_DRAFT_POSTER_TEXT.md` - corrections to wording and numbers in draft poster text.
 
 ## Important caveats
 

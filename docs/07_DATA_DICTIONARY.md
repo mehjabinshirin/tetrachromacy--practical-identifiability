@@ -18,6 +18,12 @@ was called or the 400-trial cap was reached. 1,170 records in total.
 ```
 `bias_nm`: systematic offset added to the M-peak calibration estimate (nm). `fop`: calibration error (SD units) of the three opsin-peak parameters. `fpre`: of lens, macular, and three optical-density parameters. 480 records.
 
+### `data/results_step9_roc.json`  (ROC data)
+```
+{"cohort": "carrier6", "F": 0.2, "adaptive": [max_log10_BF, n_trials_run], "fixed": [max_log10_BF, n_trials_run]}
+```
+Decision statistic = the maximum log10 Bayes factor reached within 400 trials (runs stop early above 4). Sweeping a threshold gives the ROC. Cohorts: variable (trichromat controls; F 0.2: 330, F 0.5: 130), carrier6 (F 0.2: 100, F 0.5: 60), carrier12 (F 0.2: 100). `src/make_fig8_9.py` draws the figure.
+
 ### Summaries
 * `data/summary_step7.csv`, `data/summary_step8.csv`: per-cell counts, rates, exact 95 % CIs, median (and quartile) trials among called observers. Columns are listed in the CSV headers; produced by `src/summarize_results.py`.
 * `data/logs/*.txt`: console output of each analysis; `data/logs/summary_tables.md` is the table text used in `docs/03_RESULTS.md`.
