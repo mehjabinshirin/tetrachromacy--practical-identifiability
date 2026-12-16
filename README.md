@@ -6,6 +6,8 @@ A simulation study of whether a fourth cone class (as may occur in female carrie
 behaviourally, given the normal person-to-person variation in lens density, macular pigment and cone peak wavelength.
 Poster for the Annual Nepal AI School (ANAIS) 2026. *Status: preliminary simulation study; not peer reviewed; no human data.*
 
+**Poster:** `poster/ANAIS2026_poster_final.pdf` (editable version: `ANAIS2026_poster_final.pptx`).
+
 ## Headline results (all numbers regenerate from this repo)
 
 | Question | Answer (under the model's assumptions) | Where |
