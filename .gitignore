@@ -5,3 +5,6 @@ __pycache__/
 *.out
 .DS_Store
 .ipynb_checkpoints/
+
+# institutional logos used only in the poster header (not redistributed)
+poster/logos/

@@ -1,6 +1,6 @@
 # 9. Fact-check of draft poster text (December 2026)
 
-Draft ANAIS poster text and a pasted four-panel outline were checked against the data in this repository. Items below were **corrected or removed** in `poster/ANAIS2026_poster_final.pptx`.
+Draft ANAIS poster text and a pasted four-panel outline were checked against the data in this repository. Items below were **corrected or removed** in `poster/ANAIS2026_poster_v3.pptx`.
 
 | Draft statement | Problem | What the poster says now |
 |---|---|---|
