@@ -9,7 +9,7 @@
 
 1. **Hook (15 s).** "Some women carry the genes for a fourth cone type. Almost none show four-dimensional colour vision in tests. Can we even tell?"
 2. **Problem (30 s).** "To test, you need light that stimulates only the fourth cone. But a fourth cone is a few nanometres from the M cone, and people's lenses, macular pigment and cone peaks vary. So light that is 'silent' for the average eye leaks into the other cones of real eyes. In my simulation, 45 % of ordinary people would see a bigger leak than the signal."
-3. **Finding (45 s).** "A trichromat with a slightly shifted M cone can imitate a carrier almost perfectly: thousands of trials without extra information. If we know the observer's M peak to about 0.3 nm and pick each next stimulus by expected information, 88 % of simulated 6-nm carriers are detected in a median of 60 trials with no false alarms among 330 trichromats. A random schedule finds only 13 %."
+3. **Finding (45 s).** "A trichromat with a slightly shifted M cone can imitate a carrier almost perfectly: thousands of trials without extra information. If we calibrate the observer's optics and cone peaks (M peak to about 0.3 nm) and pick each next stimulus by expected information, 88 % of simulated 6-nm carriers are detected in a median of 60 trials with no false alarms among 330 trichromats. A random schedule finds only 13 %."
 4. **Caveat (20 s).** "It's a simulation. Calibration to that precision is assumed, not shown, and a bias of 3 nm makes false alarms jump to 38 %."
 5. **Close (10 s).** "So the bottleneck is knowing the observer, not the display."
 
@@ -87,3 +87,11 @@
 * Open `figures/fig6_mimic.png` and ask the audience: "if the dots lie on the diagonal, can you tell the two observers apart?"
 * Live: `python src/step4_real_model.py` (5 seconds) shows rho and the leak calculation; `python tests/test_model.py` shows the model matches published values.
 * Whiteboard: draw three cone curves, add the fourth just to the right of M, shade the difference.
+
+## Extra questions to expect
+
+**Why 88 % in one place and 82 % in another?** Different random seeds, so different virtual observers. The difference is within sampling error (Fisher p about 0.32; 90 % vs 93 %, p about 0.61).
+
+**Does the test ever say someone is a trichromat?** Not at +-0.3 nm: all 330 simulated trichromats were undecided after 400 trials. It detects carriers; it does not rule them out.
+
+**What has to be calibrated?** All 8 parameters, not only the M peak.

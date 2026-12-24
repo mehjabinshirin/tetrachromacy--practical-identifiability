@@ -132,6 +132,12 @@ Rows with bias +0.00 and f opsin / f pre = (0.2, 1.0) or (1.0, 0.2) are the prec
 1. A fourth cone 3 to 12 nm from M has 2 to 6 % of its norm outside normal cone space and can receive at most about 1.6 to 4.5 % contrast through 5 primaries.
 2. Normal observer variability makes a stimulus designed for the average eye leak into L, M and S by an amount comparable to or larger than that signal, for 45 to 75 % of trichromats.
 3. Neither robust design nor more primaries removes this; a trichromat with a slightly displaced M cone can imitate a carrier (about 0.0004 to 0.0023 nats per trial: thousands of trials).
-4. Knowing the observer's own parameters (about +-0.3 nm on the M peak, plus lens and macular parameters) and choosing stimuli adaptively makes detection feasible in simulation: 88 to 90 % sensitivity, about 25 to 60 trials median,
+4. Knowing the observer's own parameters (all 8 parameters to +-0.2 SD, about +-0.3 nm on the M peak) and choosing stimuli adaptively makes detection feasible in simulation: 88 to 90 % sensitivity, about 25 to 60 trials median,
    0 false calls in 330 trichromats.
 5. The method is sensitive to systematic calibration bias (false calls 38 % at a 3 nm bias), cannot detect low-gain carriers, and flags observers whose fourth cone is pooled into three channels.
+
+## Notes added after re-running (24 December 2026)
+
+* Trichromats are not positively cleared at +-0.3 nm: all 330 reached 400 trials undecided.
+* The 4,500 to 10,700 trial range is for a 6 nm carrier across three stimulus sets (median of 3 observers each). It is not a spread across observers.
+* The main run and the ROC run use different seeds, so different virtual observers and prior samples (88 % vs 82 %, 90 % vs 93 %).

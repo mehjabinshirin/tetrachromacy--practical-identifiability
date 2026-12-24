@@ -6,7 +6,7 @@ A simulation study of whether a fourth cone class (as may occur in female carrie
 behaviourally, given the normal person-to-person variation in lens density, macular pigment and cone peak wavelength.
 Poster for the Annual Nepal AI School (ANAIS) 2026. *Status: preliminary simulation study; not peer reviewed; no human data.*
 
-**Poster:** `poster/ANAIS2026_poster_v3.pdf` (editable version: `ANAIS2026_poster_v3.pptx`; rebuild with `node poster/build_poster_v3.js "Title"`; institutional logos are kept out of git).
+**Poster:** `poster/ANAIS2026_poster_v6.pdf` (editable version: `ANAIS2026_poster_v6.pptx`, edited by hand). `build_poster_v3.js` regenerates only the older v3 poster.
 
 ## Headline results (all numbers regenerate from this repo)
 
@@ -17,9 +17,9 @@ Poster for the Annual Nepal AI School (ANAIS) 2026. *Status: preliminary simulat
 | Do ordinary trichromats leak more than that? | 45 % of simulated trichromats leak more than the signal (best set) | `figures/fig3_leak_vs_signal.png` |
 | Can a robust single stimulus fix it? | No: signal-to-leak ratio stays about 1.1 to 1.3 for 4 to 10 primaries | `data/logs/step5_primaries_sweep.txt` |
 | Can a trichromat imitate a carrier? | Without calibration, almost perfectly: 0.0004 to 0.0010 nats/trial, i.e. thousands of trials | `data/logs/diag_*.txt` |
-| What if the observer's M peak is calibrated to +-0.3 nm and stimuli are chosen adaptively? | 88 % of 6 nm carriers detected (95 % CI 80 to 94) in a median of 60 trials; 90 % of 12 nm carriers in 25 trials | `data/summary_step7.csv` |
+| What if all 8 observer parameters are calibrated to +-0.2 SD (M peak +-0.3 nm) and stimuli are chosen adaptively? | 88 % of 6 nm carriers detected (95 % CI 80 to 94) in a median of 60 trials; 90 % of 12 nm carriers in 25 trials | `data/summary_step7.csv` |
 | Same, with a random fixed schedule? | 13 % and 55 % | same |
-| False alarms? | 0 of 330 trichromats (95 % upper bound 1.1 %) | same |
+| False alarms? | 0 of 330 trichromats (95 % upper bound 1.1 %); all 330 were still undecided at 400 trials | same |
 | ROC of the sequential test? | AUC 0.984 (6 nm) and 0.996 (12 nm) with adaptive selection vs 0.887 for a random schedule (independent run, 100 carriers, 330 trichromats) | `data/results_step9_roc.json`, `figures/fig8_roc.png` |
 | What breaks it? | M-peak calibration bias of 3 nm gives 38 % false calls (15 of 40); low-gain carriers are never detected; 24.5 % of "pooled" four-cone controls are flagged | `data/summary_step8.csv` |
 
